@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GroundTruth AI</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo-row">
+        <div class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="url(#grad)"/>
+            <path d="M8 14l4 4 8-8" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="grad" x1="0" y1="0" x2="28" y2="28">
+                <stop stop-color="#667eea"/>
+                <stop offset="1" stop-color="#764ba2"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <h1 class="title">GroundTruth <span class="ai-badge">AI</span></h1>
+          <p class="subtitle">Context Injector for LLMs</p>
+        </div>
+      </div>
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        Active
+      </div>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">How to Use</h2>
+      <div class="command-box">
+        <code class="command">/docs react <span class="arg">&lt;query&gt;</span></code>
+        <p class="command-hint">Type in any AI chatbot, then press Enter</p>
+      </div>
+      <div class="example">
+        <span class="example-label">Example:</span>
+        <code class="example-code">/docs react hooks</code>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Supported</h2>
+      <div class="framework-list">
+        <div class="framework-item">
+          <span class="framework-icon">⚛️</span>
+          <div class="framework-info">
+            <span class="framework-name">React</span>
+            <span class="framework-key">react.dev</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Works On</h2>
+      <div class="platform-list">
+        <div class="platform-item">
+          <span class="platform-icon">💬</span>
+          <span>ChatGPT</span>
+        </div>
+        <div class="platform-item">
+          <span class="platform-icon">🤖</span>
+          <span>Claude</span>
+        </div>
+        <div class="platform-item">
+          <span class="platform-icon">✨</span>
+          <span>Gemini</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>v1.0.0</span>
+      <span class="footer-dot">·</span>
+      <span>Stop hallucinations</span>
+    </footer>
+  </div>
+</body>
+</html>

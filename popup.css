@@ -1,0 +1,252 @@
+/* GroundTruth AI — Popup Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #0f0f14;
+  color: #e4e4e7;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 20px;
+}
+
+/* ── Header ──────────────────────────────────────────────────────── */
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.3px;
+  line-height: 1.2;
+}
+
+.ai-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  padding: 2px 7px;
+  border-radius: 6px;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: #71717a;
+  margin-top: 2px;
+}
+
+.status-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #38ef7d;
+  background: rgba(56, 239, 125, 0.08);
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid rgba(56, 239, 125, 0.15);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #38ef7d;
+  box-shadow: 0 0 8px rgba(56, 239, 125, 0.6);
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; box-shadow: 0 0 8px rgba(56, 239, 125, 0.6); }
+  50% { opacity: 0.6; box-shadow: 0 0 4px rgba(56, 239, 125, 0.3); }
+}
+
+/* ── Sections ────────────────────────────────────────────────────── */
+
+.section {
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #71717a;
+  margin-bottom: 10px;
+}
+
+/* ── Command Box ─────────────────────────────────────────────────── */
+
+.command-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 14px 16px;
+  text-align: center;
+}
+
+.command {
+  font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: #a78bfa;
+  letter-spacing: 0.3px;
+}
+
+.command .arg {
+  color: #667eea;
+  font-weight: 400;
+}
+
+.command-hint {
+  font-size: 11px;
+  color: #52525b;
+  margin-top: 6px;
+}
+
+.example {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: rgba(102, 126, 234, 0.06);
+  border-radius: 8px;
+  border: 1px solid rgba(102, 126, 234, 0.1);
+}
+
+.example-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #52525b;
+}
+
+.example-code {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 12px;
+  color: #c4b5fd;
+}
+
+/* ── Framework List ──────────────────────────────────────────────── */
+
+.framework-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.framework-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.framework-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.framework-icon {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.framework-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.framework-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e4e4e7;
+}
+
+.framework-key {
+  font-family: 'SF Mono', monospace;
+  font-size: 10px;
+  color: #52525b;
+}
+
+/* ── Platform List ───────────────────────────────────────────────── */
+
+.platform-list {
+  display: flex;
+  gap: 8px;
+}
+
+.platform-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #a1a1aa;
+}
+
+.platform-icon {
+  font-size: 14px;
+}
+
+/* ── Footer ──────────────────────────────────────────────────────── */
+
+.footer {
+  text-align: center;
+  font-size: 10px;
+  color: #3f3f46;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.footer-dot {
+  margin: 0 4px;
+}
